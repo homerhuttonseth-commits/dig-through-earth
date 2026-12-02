@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dig Through Earth – Find Your Other Side</title>
+<meta name="description" content="Enter any place and see where you would come out if you dug a straight tunnel through the centre of Earth.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">🌍 Dig Through Earth</a>
+  <nav><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+</header>
+<section class="hero" id="top">
+  <p class="eyebrow">Antipode finder</p>
+  <h1>Dig a tunnel straight through the Earth.<br><span>Where do you come out?</span></h1>
+  <form id="form" autocomplete="off">
+    <input id="q" type="search" placeholder="City, town, country, postcode or address" aria-label="Location" enterkeyhint="search">
+    <button id="go" type="submit">FIND MY OTHER SIDE</button>
+  </form>
+  <div class="chips" aria-label="Try an example"><button type="button">London</button><button type="button">New York</button><button type="button">Luxembourg</button><button type="button">Sydney</button><button type="button">Tokyo</button></div>
+  <p id="status" role="status"></p>
+</section>
+<main class="grid" id="explore">
+  <section class="globe-wrap">
+    <canvas id="globe" aria-label="Interactive 3D globe"></canvas>
+    <div class="ctrl">
+      <button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button>
+      <button id="flip" disabled>Flip to other side</button>
+    </div>
+    <p class="hint">Drag to rotate · scroll or pinch to zoom</p>
+  </section>
+  <aside id="results" class="results"><div class="card empty"><h3>Your result appears here</h3><p>Type a place above and press the button. Try one of the examples.</p></div></aside>
+</main>
+<section class="how" id="how">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="card"><b>1</b><h3>Find the place</h3><p>Your search is turned into latitude and longitude by the free OpenStreetMap Nominatim service.</p></div>
+    <div class="card"><b>2</b><h3>Flip the coordinates</h3><p>The opposite point has the latitude reversed (north ↔ south) and 180° added to the longitude.</p></div>
+    <div class="card"><b>3</b><h3>Tunnel through</h3><p>A straight tunnel through the centre is one Earth diameter long: about 12,742 km (7,918 miles).</p></div>
+  </div>
+</section>
+<footer id="about"><p>Free for everyone. No sign-up, no ads. Place data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via Nominatim. Globe continents are simplified.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
